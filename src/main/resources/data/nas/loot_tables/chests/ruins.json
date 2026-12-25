@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "bonus_rolls": 0,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "nas:chests/categories/common",
+          "weight": 42
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "nas:chests/categories/uncommon",
+          "weight": 28
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "nas:chests/categories/rare",
+          "weight": 24
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "nas:chests/categories/very_rare",
+          "weight": 6
+        }
+      ]
+    }
+  ],
+  "random_sequence": "nas:chests/ruins"
+}
