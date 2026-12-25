@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "nas:chests/categories/rare_cache",
+  "pools": [
+    {
+      "name": "rare_cache_reward",
+      "rolls": 1,
+      "entries": [
+        {"type":"minecraft:item","name":"minecraft:tipped_arrow","weight":1,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":3}},{"function":"minecraft:set_potion","id":"minecraft:poison"}]},
+        {"type":"minecraft:item","name":"minecraft:tipped_arrow","weight":1,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":3}},{"function":"minecraft:set_potion","id":"minecraft:slowness"}]},
+        {"type":"minecraft:item","name":"minecraft:tipped_arrow","weight":1,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":3}},{"function":"minecraft:set_potion","id":"minecraft:weakness"}]},
+        {"type":"minecraft:item","name":"minecraft:tipped_arrow","weight":1,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":3}},{"function":"minecraft:set_potion","id":"minecraft:healing"}]},
+        {"type":"minecraft:item","name":"minecraft:tipped_arrow","weight":1,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":3}},{"function":"minecraft:set_potion","id":"minecraft:harming"}]},
+        {"type":"minecraft:item","name":"minecraft:tipped_arrow","weight":1,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":3}},{"function":"minecraft:set_potion","id":"minecraft:fire_resistance"}]},
+        {"type":"minecraft:item","name":"minecraft:tipped_arrow","weight":1,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":3}},{"function":"minecraft:set_potion","id":"minecraft:swiftness"}]},
+        {"type":"minecraft:item","name":"minecraft:golden_apple","weight":1},
+        {"type":"minecraft:item","name":"minecraft:gold_ingot","weight":4,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":2}}]},
+        {"type":"minecraft:item","name":"minecraft:gold_nugget","weight":4,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":4}}]},
+        {"type":"minecraft:item","name":"minecraft:raw_gold","weight":4,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":2}}]},
+        {"type":"minecraft:item","name":"minecraft:emerald","weight":4},
+        {"type":"minecraft:item","name":"minecraft:experience_bottle","weight":4},
+        {"type":"minecraft:item","name":"minecraft:enchanted_book","weight":1,"functions":[{"function":"minecraft:set_enchantments","enchantments":{"minecraft:sharpness":{"type":"minecraft:uniform","min":1,"max":2}}}]},
+        {"type":"minecraft:item","name":"minecraft:enchanted_book","weight":1,"functions":[{"function":"minecraft:set_enchantments","enchantments":{"minecraft:efficiency":{"type":"minecraft:uniform","min":1,"max":2}}}]}
+      ]
+    }
+  ]
+}

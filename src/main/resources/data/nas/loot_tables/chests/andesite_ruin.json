@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "nas:chests/andesite_ruin",
+  "pools": [
+    {"name":"food_bread","rolls":1,"entries":[{"type":"minecraft:item","name":"minecraft:bread","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":2}}]}]},
+    {"name":"food_chicken","rolls":1,"entries":[{"type":"minecraft:item","name":"minecraft:cooked_chicken","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":2}}]}]},
+    {"name":"agriculture_wheat","rolls":1,"entries":[{"type":"minecraft:item","name":"minecraft:wheat_seeds","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":4}}]}]},
+    {"name":"materials_copper","rolls":1,"entries":[{"type":"minecraft:item","name":"minecraft:copper_ingot","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":3}}]}]},
+    {"name":"materials_coal","rolls":1,"entries":[{"type":"minecraft:item","name":"minecraft:coal","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":4}}]}]},
+    {"name":"equipment_pickaxe","rolls":1,"entries":[{"type":"minecraft:item","name":"minecraft:iron_pickaxe","functions":[{"function":"minecraft:set_damage","damage":{"type":"minecraft:uniform","min":0.5,"max":0.9}},{"function":"minecraft:set_enchantments","conditions":[{"condition":"minecraft:random_chance","chance":0.06}],"enchantments":{"minecraft:efficiency":{"type":"minecraft:uniform","min":1,"max":2}}}]}]},
+    {"name":"equipment_arrows","rolls":1,"entries":[{"type":"minecraft:item","name":"minecraft:arrow","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":3,"max":6}}]}]},
+    {"name":"food_pork_optional","rolls":1,"conditions":[{"condition":"minecraft:random_chance","chance":0.65}],"entries":[{"type":"minecraft:item","name":"minecraft:cooked_porkchop","functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":2}}]}]},
+    {"name":"rare_minerals","rolls":1,"conditions":[{"condition":"minecraft:random_chance","chance":0.65}],"entries":[{"type":"minecraft:item","name":"minecraft:amethyst_shard","weight":1,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":2}}]},{"type":"minecraft:item","name":"minecraft:lapis_lazuli","weight":1,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":2}}]},{"type":"minecraft:item","name":"minecraft:redstone","weight":1,"functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":3}}]},{"type":"minecraft:item","name":"minecraft:torchflower_seeds","weight":1}]},
+    {"name":"rare_cache_optional","rolls":1,"conditions":[{"condition":"minecraft:random_chance","chance":0.65}],"entries":[{"type":"minecraft:loot_table","name":"nas:chests/categories/rare_cache"}]}
+  ]
+}
