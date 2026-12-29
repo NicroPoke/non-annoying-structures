@@ -4,31 +4,262 @@
     {
       "rolls": {
         "type": "minecraft:uniform",
-        "min": 2,
-        "max": 4
+        "min": 6,
+        "max": 8
       },
       "bonus_rolls": 0,
       "entries": [
         {
           "type": "minecraft:loot_table",
           "name": "nas:chests/categories/common",
-          "weight": 42
+          "weight": 65
         },
         {
           "type": "minecraft:loot_table",
           "name": "nas:chests/categories/uncommon",
-          "weight": 28
-        },
-        {
-          "type": "minecraft:loot_table",
-          "name": "nas:chests/categories/rare",
           "weight": 24
         },
         {
           "type": "minecraft:loot_table",
+          "name": "nas:chests/categories/rare",
+          "weight": 10
+        },
+        {
+          "type": "minecraft:loot_table",
           "name": "nas:chests/categories/very_rare",
-          "weight": 6
+          "weight": 1
         }
+      ]
+    },
+    {
+      "name": "utility_items",
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {"type":"minecraft:item","name":"minecraft:spyglass","weight":1},
+        {"type":"minecraft:item","name":"minecraft:clock","weight":3},
+        {"type":"minecraft:item","name":"minecraft:compass","weight":4},
+        {"type":"minecraft:item","name":"minecraft:saddle","weight":2},
+        {"type":"minecraft:item","name":"minecraft:lead","weight":3},
+        {"type":"minecraft:item","name":"minecraft:leather_horse_armor","weight":1},
+        {"type":"minecraft:item","name":"minecraft:map","weight":4},
+        {"type":"minecraft:item","name":"minecraft:name_tag","weight":1},
+        {"type":"minecraft:item","name":"minecraft:golden_carrot","weight":2},
+        {
+          "type":"minecraft:item",
+          "name":"minecraft:spectral_arrow",
+          "weight":3,
+          "functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":5}}]
+        },
+        {
+          "type":"minecraft:item",
+          "name":"minecraft:paper",
+          "weight":7,
+          "functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":2,"max":5}}]
+        },
+        {
+          "type":"minecraft:item",
+          "name":"minecraft:feather",
+          "weight":6,
+          "functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":3}}]
+        },
+        {
+          "type":"minecraft:item",
+          "name":"minecraft:leather",
+          "weight":4,
+          "functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":3}}]
+        },
+        {
+          "type":"minecraft:item",
+          "name":"minecraft:ink_sac",
+          "weight":4,
+          "functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":3}}]
+        },
+        {
+          "type":"minecraft:item",
+          "name":"minecraft:glow_ink_sac",
+          "weight":2,
+          "functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":2}}]
+        },
+        {
+          "type":"minecraft:item",
+          "name":"minecraft:honey_bottle",
+          "weight":3
+        },
+        {
+          "type":"minecraft:item",
+          "name":"minecraft:amethyst_shard",
+          "weight":2,
+          "functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":2}}]
+        },
+        {
+          "type":"minecraft:item",
+          "name":"minecraft:emerald",
+          "weight":2,
+          "functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":2}}]
+        },
+        {"type":"minecraft:item","name":"minecraft:rabbit_foot","weight":1},
+        {
+          "type":"minecraft:item",
+          "name":"minecraft:rabbit_hide",
+          "weight":2,
+          "functions":[{"function":"minecraft:set_count","count":{"type":"minecraft:uniform","min":1,"max":2}}]
+        },
+        {"type":"minecraft:item","name":"minecraft:scute","weight":1}
+      ]
+    },
+    {
+      "name": "exploration_maps",
+      "rolls": 1,
+      "conditions": [
+        {"condition": "minecraft:random_chance", "chance": 0.6}
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "minecraft:on_woodland_explorer_maps",
+              "decoration": "mansion",
+              "zoom": 2,
+              "search_radius": 500,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {"translate": "filled_map.mansion"}
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "minecraft:on_ocean_explorer_maps",
+              "decoration": "monument",
+              "zoom": 1,
+              "search_radius": 200,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {"translate": "filled_map.monument"}
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:map",
+          "functions": [
+            {
+              "function": "minecraft:exploration_map",
+              "destination": "minecraft:on_treasure_maps",
+              "decoration": "red_x",
+              "zoom": 1,
+              "search_radius": 100,
+              "skip_existing_chunks": false
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {"translate": "filled_map.buried_treasure"}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "potion",
+      "rolls": 1,
+      "conditions": [
+        {"condition": "minecraft:random_chance", "chance": 0.35}
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {"function": "minecraft:set_potion", "id": "minecraft:night_vision"}
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {"function": "minecraft:set_potion", "id": "minecraft:fire_resistance"}
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "functions": [
+            {"function": "minecraft:set_potion", "id": "minecraft:healing"}
+          ]
+        }
+      ]
+    },
+    {
+      "name": "pottery_sherd",
+      "rolls": 1,
+      "conditions": [
+        {"condition": "minecraft:random_chance", "chance": 0.25}
+      ],
+      "entries": [
+        {"type": "minecraft:item", "name": "minecraft:archer_pottery_sherd"},
+        {"type": "minecraft:item", "name": "minecraft:prize_pottery_sherd"},
+        {"type": "minecraft:item", "name": "minecraft:arms_up_pottery_sherd"},
+        {"type": "minecraft:item", "name": "minecraft:skull_pottery_sherd"}
+      ]
+    },
+    {
+      "name": "music_disc",
+      "rolls": 1,
+      "conditions": [
+        {"condition": "minecraft:random_chance", "chance": 0.08}
+      ],
+      "entries": [
+        {"type": "minecraft:item", "name": "minecraft:music_disc_13", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_cat", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_blocks", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_chirp", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_far", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_mall", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_mellohi", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_stal", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_strad", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_ward", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_11", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_wait", "weight": 3},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_otherside", "weight": 2},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_5", "weight": 1},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_pigstep", "weight": 1},
+        {"type": "minecraft:item", "name": "minecraft:music_disc_relic", "weight": 1}
+      ]
+    },
+    {
+      "name": "golden_apple",
+      "rolls": 1,
+      "conditions": [
+        {"condition": "minecraft:random_chance", "chance": 0.04}
+      ],
+      "entries": [
+        {"type": "minecraft:item", "name": "minecraft:golden_apple"}
+      ]
+    },
+    {
+      "name": "enchanted_golden_apple",
+      "rolls": 1,
+      "conditions": [
+        {"condition": "minecraft:random_chance", "chance": 0.005}
+      ],
+      "entries": [
+        {"type": "minecraft:item", "name": "minecraft:enchanted_golden_apple"}
       ]
     }
   ],
