@@ -2,13 +2,31 @@
   "placement": {
     "type": "minecraft:random_spread",
     "salt": 197846231,
-    "separation": 24,
-    "spacing": 32
+    "separation": 125,
+    "spacing": 150
   },
   "structures": [
-    {
-      "structure": "nas:ruins",
-      "weight": 1
-    }
+    {"structure":"nas:abandoned_church","weight":1},
+    {"structure":"nas:abandoned_farmland","weight":1},
+    {"structure":"nas:altar","weight":1},
+    {"structure":"nas:andesite_ruin","weight":1},
+    {"structure":"nas:anvil_ruin","weight":1},
+    {"structure":"nas:arch_ruin","weight":1},
+    {"structure":"nas:cemetery","weight":1},
+    {"structure":"nas:circular_ruin","weight":1},
+    {"structure":"nas:desert_column","weight":10},
+    {"structure":"nas:desert_wall","weight":10},
+    {"structure":"nas:diorite_ruin","weight":1},
+    {"structure":"nas:fountain","weight":1},
+    {"structure":"nas:frog_statue","weight":1},
+    {"structure":"nas:garden","weight":1},
+    {"structure":"nas:monster_skeleton","weight":1},
+    {"structure":"nas:mud_ruin","weight":1},
+    {"structure":"nas:old_tree","weight":1},
+    {"structure":"nas:old_wall","weight":1},
+    {"structure":"nas:stone_ruin","weight":1},
+    {"structure":"nas:tower_ruin","weight":1},
+    {"structure":"nas:tower_ruin2","weight":1},
+    {"structure":"nas:villager_statue","weight":1}
   ]
 }

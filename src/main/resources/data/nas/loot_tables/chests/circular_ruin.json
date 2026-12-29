@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "nas:chests/circular_ruin",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "nas:chests/ruins"
+        }
+      ]
+    }
+  ]
+}
